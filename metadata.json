@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Blog AI",
+  "description": "A modern blog platform that leverages AI to automatically generate summaries for markdown-based articles. It features a clean editor, search functionality, and a comment system.",
+  "requestFramePermissions": []
+}
